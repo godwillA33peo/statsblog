@@ -154,6 +154,139 @@
     "text": "The mental model to take away\nHere’s the shift I want you to make:\nBefore: “I have data in a CSV. I’ll fit a model to it.”\nAfter: “My data is a sample of realisations from an unknown data-generating process. My model is a hypothesis about what that process looks like. Training is estimating the parameters of that process. Evaluation is checking whether my hypothesis is consistent with new realisations.”\nThat second framing is what statistics gives you. It’s more precise, more honest, and it leads to better models.\nNext week, we’ll build on this foundation. You now know that your data comes from distributions and your models estimate distributions. But what exactly are you estimating when you compute a mean, a variance, or a loss? That’s the world of expected values,and it turns out your loss function is one.\n\nThis is article 2 of Stats Beneath, a weekly series on the statistical foundations of machine learning. Subscribe to get each article when it’s published."
   },
   {
+    "objectID": "notes/students-ai-policy/index.html",
+    "href": "notes/students-ai-policy/index.html",
+    "title": "The Missing Seat at the Drawing Board: Putting Students at the Centre of University AI Policy",
+    "section": "",
+    "text": "I have been putting off writing this reflection for weeks. Then today I came across a LinkedIn post about a “Moveable Feast” that brought researchers, educators, parents, developers and policymakers together to map how AI is changing education research. Students were not on that list. Maybe they took part and simply weren’t mentioned, I don’t know. Either way, it sent me straight back to my years working on meaningful youth engagement in health.\nThree months into my PhD, I have read a lot of research and news about AI in education. One theme keeps coming back: students are not at the drawing board when universities write their AI policies. So I keep asking the same questions. Are students involved at all? If they are, in what role: as survey respondents, as stakeholders, as partners? Or does a new AI policy simply arrive, telling them which tools they can use, what counts as AI use, how to cite it and what counts as misconduct? And underneath all that: what do students themselves think AI is doing to their learning? Do they want it gone, or kept with safeguards, given how useful it can be? How do they feel about it, and is it affecting their mental health?\nWhen I asked a few of the students I teach this semester, their feelings were mixed. Some think AI should be allowed, because the world they are heading into runs on it. Others think it should not. Every day they look at their dream jobs and the skills those jobs need, and AI is on that list. AI skills now top the World Economic Forum’s ranking of the skills employers expect to grow fastest (WEF, Future of Jobs Report 2027). But what even are AI skills? The report describes them broadly as using digital tools, working with data and applying AI to solve problems. And what counts as AI use? Asking a chatbot to explain a concept, or asking it to write the whole essay?"
+  },
+  {
+    "objectID": "notes/students-ai-policy/index.html#asked-but-not-heard",
+    "href": "notes/students-ai-policy/index.html#asked-but-not-heard",
+    "title": "The Missing Seat at the Drawing Board: Putting Students at the Centre of University AI Policy",
+    "section": "Asked, but not heard",
+    "text": "Asked, but not heard\nStudents say they want a say. In a 2024 survey of 3,839 students across 16 countries, 71% said universities should involve them in deciding which AI tools to adopt. Yet 86% said they were not fully aware of their university’s AI guidelines (Digital Education Council). In a UK survey this year, 95% of undergraduates said they use AI, yet only 36% felt their university encouraged them to (HEPI, 2026).\nThe policies show little sign of that voice. Sam Illingworth looked for the AI policies of 163 UK universities and found public ones for only 96. For most of those, he found no evidence that students had helped shape them, with Arts University Plymouth the one clear exception (HEPI, 2026). Where students are involved, it tends to be small and local. In one recent study, student leaders ran policy workshops with no staff in the room and co-wrote ten recommendations (Seki et al., 2026). And involvement can be hollow. A student-partner project at the University of Cape Town warns that co-creation meant to widen student voice can end up symbolic (UCT slides). I know that risk from youth work: being in the room is not the same as being heard.\nIreland has written the right principle down. The National Student Engagement Programme and Trinity College Dublin Students’ Union are listed among the contributors to the Higher Education Authority’s 2025 framework on generative AI (HEA, 2025). A companion paper describes students as partners (O’Sullivan et al., 2025). What I have not yet seen is how often that partnership changes the text of an actual policy."
+  },
+  {
+    "objectID": "notes/students-ai-policy/index.html#anything-for-us-without-us-is-against-us",
+    "href": "notes/students-ai-policy/index.html#anything-for-us-without-us-is-against-us",
+    "title": "The Missing Seat at the Drawing Board: Putting Students at the Centre of University AI Policy",
+    "section": "Anything for us without us is against us",
+    "text": "Anything for us without us is against us\nBefore statistics took over my life, and while I was still an undergraduate studying it, I was a youth advocate for better sexual and reproductive health services for young people in Zimbabwe. Our manifesto was simple: anything for us without us is against us. You cannot design programmes for young people, or make policies that affect them, without them at the table.\nOver the past decade, the health sector has built whole strategies around involving the communities affected by a disease or a programme. After years of hard work, it realised that the people affected belong at the table. The global HIV response, for example, now sets targets for how much of the work communities should lead themselves (UNAIDS, 2021). Health may be different from other fields, and there have been gaps. But there have also been clear wins.\nI was one of the young people taking part in shaping several of Zimbabwe’s policies and strategies. They include the national adolescent and youth sexual and reproductive health strategies, the School Health Policy (2018), broader youth and education laws, and the national HIV strategic plans, including ZNASP V (2026-2030). Not through a survey or a poll, but by sharing the room with policymakers, parliamentarians and ministers. In national consultations, teams of young people travelled the country asking other young people how they felt about these policies, what they would change and what future they wanted. Those conversations helped shape most of these policies.\nA strategy on paper changes nothing by itself, so we checked. For the adolescent health strategy, I was one of the young people evaluating whether health workers followed its service guidelines, using mystery clients and exit interviews. To this day, formal, funded structures keep young people involved in shaping policy, in Zimbabwe and in many other countries, mostly in health. Zimbabwe’s youth network works at district, provincial and national level, and we documented how it brings about change. You can read the case study here."
+  },
+  {
+    "objectID": "notes/students-ai-policy/index.html#so-why-not-in-education",
+    "href": "notes/students-ai-policy/index.html#so-why-not-in-education",
+    "title": "The Missing Seat at the Drawing Board: Putting Students at the Centre of University AI Policy",
+    "section": "So why not in education?",
+    "text": "So why not in education?\nSo I have spent time reading about whether education has anything similar. As a student myself, I know almost every university has a students’ union, but how are unions involved in issues like this? Module surveys run in the middle or at the end of a semester, and few students fill them in. That is consultation at best. On AI, the decisions are being made now, and students are mostly reading the results rather than helping to write them.\nShould universities involve students in decisions about AI? How? Would it make a difference, and how would we know? The health sector’s answer was to put the people affected at the table, then check whether their involvement was real. Education has not had that conversation yet.\nMaybe it starts with trust. Trust that students have something worth hearing, and the patience to understand how they feel about AI: what they think it does to their learning, what they want kept and what worries them. Then we can talk about policies, with students holding the pen too. In Zimbabwe, trust meant young people sharing the room with ministers, then checking whether the strategy was followed. For universities, it could mean real seats where AI policy is written, and a part in checking whether it works. Anything for us without us is against us, and AI policy is no exception."
+  },
+  {
+    "objectID": "notes/ai-higher-education-part1/index.html",
+    "href": "notes/ai-higher-education-part1/index.html",
+    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
+    "section": "",
+    "text": "A student’s perspective on AI, academic integrity, and what learning actually needs to look like now."
+  },
+  {
+    "objectID": "notes/ai-higher-education-part1/index.html#the-contradiction-nobody-wants-to-name",
+    "href": "notes/ai-higher-education-part1/index.html#the-contradiction-nobody-wants-to-name",
+    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
+    "section": "The Contradiction Nobody Wants to Name",
+    "text": "The Contradiction Nobody Wants to Name\nYou cannot open a laptop in 2026 without touching AI.\nAdobe Reader prompts you to summarise the document before you’ve read a word. Google serves you an AI answer before the first blue link. Gmail wants to respond to your emails for you. LinkedIn wants to rewrite your posts. Grammarly is rewriting your sentences as you type them. GitHub Copilot is completing your code before you’ve finished thinking it through.\nGoogle Gemini is embedded in Docs, Slides, and Gmail. Microsoft Copilot lives inside Word, PowerPoint, and Excel: summarising, generating, suggesting, at every turn. These are the tools your university pays for, licenses, and recommends.\nThese aren’t tools students are sneaking in through the back door. These are the defaults. The licensed, institutionally approved, school-recommended defaults.\nAnd yet, we sign declarations stating we haven’t used AI.\nI want to be careful here, because this isn’t an argument for academic dishonesty. It’s an argument for institutional honesty. The dishonesty in higher education right now isn’t students using AI. It’s the pretence, increasingly impossible to maintain, that opting out is even an option."
+  },
+  {
+    "objectID": "notes/ai-higher-education-part1/index.html#the-maths-teacher-was-right.-but-the-problem-is-subtler-than-you-think",
+    "href": "notes/ai-higher-education-part1/index.html#the-maths-teacher-was-right.-but-the-problem-is-subtler-than-you-think",
+    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
+    "section": "The Maths Teacher Was Right. But the Problem Is Subtler Than You Think",
+    "text": "The Maths Teacher Was Right. But the Problem Is Subtler Than You Think\nMy high school maths teacher used to say: you learn maths by doing it. A hundred problems. Struggle, failure, correction, pattern recognition, until the concept stops being something you look up and becomes something you know. That principle hasn’t changed.\nWhat’s changed is that AI makes it very easy to simulate having done the work without actually doing it. A student can produce a polished answer without ever building the mental scaffold that makes the answer theirs. The output looks identical. The learning is absent.\nThat’s the real danger. And it’s subtle enough that even well-intentioned students can fall into it without noticing. You’re not cheating in the old sense. You’re not copying someone else’s essay. You’re doing something arguably more insidious: producing output that looks like understanding while quietly bypassing the process that would have created it."
+  },
+  {
+    "objectID": "notes/ai-higher-education-part1/index.html#which-subjects-are-most-exposed",
+    "href": "notes/ai-higher-education-part1/index.html#which-subjects-are-most-exposed",
+    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
+    "section": "Which Subjects Are Most Exposed?",
+    "text": "Which Subjects Are Most Exposed?\nNot all disciplines are equally vulnerable, and this distinction matters enormously for how institutions should respond.\nThe subjects most at risk are the ones where the output is the product: essays, reports, literature reviews, code submissions, reflection journals, policy briefs. In these disciplines, a polished final document has historically been sufficient evidence of learning. AI breaks that assumption completely. There is now no reliable inference from a well-written essay to the mind that supposedly wrote it.\nLess exposed are the subjects where the process is observable: lab practicals, oral defences, field placements, mathematical derivations shown step by step under exam conditions. In these settings, AI cannot silently substitute for you: the work leaves traces of the person doing it.\nThis is exactly why a supervisor reviewing your models can tell whether you understand them. Every modelling decision encodes a reasoning process, and that process either holds up under questioning or it doesn’t.\nWhen I fit Bayesian spatial models for my thesis, I insist on being able to derive the posterior distribution by hand. I want to explain why a single child’s malaria test result is a Bernoulli trial, why aggregating across children within a cluster gives you a Binomial likelihood, and why a Poisson approximation fails here: the data doesn’t qualify as a rare event. That argument has to live in my head, not in a chatbot response. When my supervisor pushes back, I need to have it.\nA submitted PDF essay encodes none of that. You cannot tell, from the document alone, whether the person who wrote it could defend a single sentence.\nDo universities still build that kind of intuition? That’s the question I’m not sure anyone is asking loudly enough.\nThe implication is important: the subjects that have always assessed through final written outputs are the ones that need to rethink their assessment design most urgently. The lab sciences and oral traditions have, perhaps accidentally, built in a degree of robustness. The humanities and social sciences, which have long relied on the essay as the primary vehicle of assessment, face the sharpest disruption."
+  },
+  {
+    "objectID": "notes/ai-higher-education-part1/index.html#so-what-might-actually-work-and-who-gets-to-decide",
+    "href": "notes/ai-higher-education-part1/index.html#so-what-might-actually-work-and-who-gets-to-decide",
+    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
+    "section": "So What Might Actually Work, and Who Gets to Decide?",
+    "text": "So What Might Actually Work, and Who Gets to Decide?\nI want to be careful here, because I don’t think I have the answer. What I have is a reflection, and a strong feeling that the answer cannot come from one side of the table alone.\nSome things feel worth exploring. Mini vivas, short oral defences where you’re asked to explain your own work, could tell a lecturer more in ten minutes than a submitted document ever could. Though I’ll be honest: if we’re not careful, students will just cram their own essays the night before, and we’ll have shifted the performance without shifting the learning.\nProcess-documented submissions. Staged drafts. Live problem-solving with unseen material. These aren’t new ideas. What’s new is the urgency.\nBut here’s what I keep coming back to, from a different part of my life entirely. I spent years working in HIV and SRHR advocacy and programme design, having been that same affected young person to being one of the people designing, implementing and evaluating such programs. The consistent failure in that space, not from bad intentions but from bad process, was designing for young people without designing with them. Programmes built on assumptions. Policies shaped by what adults thought young people needed, or feared, or would do. They often missed. Not because the people designing them were wrong to care, but because the people most affected weren’t genuinely at the drawing board.\nI see the same dynamic in higher education’s response to AI. The conversation is happening: in faculty meetings, in policy committees, in academic integrity offices. Students are largely not in that room. And yet students are the ones living inside this contradiction every day, navigating which tools are permitted, which are invisible, which are unavoidable, and what any of it actually means for whether they’re learning.\nWhat I’d actually advocate for is simple, and it’s not a policy recommendation: honest, structured conversations between institutions and students about what AI is actually doing to learning, not just to integrity. Not enforcement consultations. Not feedback forms. Real co-design, where students’ reflections about their own formation are treated as evidence, not noise.\nBecause right now the institutional response is built mostly on assumption and the instinct to protect academic integrity as a procedural value. I understand that instinct. I just don’t think it’s working. And I don’t think it will work until the people most affected are genuinely part of figuring out what comes next.\nThere is a distinction, and I think it’s the most important one in this conversation, between using AI as an agent to produce assignments, and using AI as a scaffold to genuinely understand better. One hollows out your formation. The other accelerates it. But students can only make that distinction meaningfully if someone has actually talked them through it, honestly, not in a two-hour compliance module.\nAI is here to stay. Learning will never look the same. The question institutions need to stop avoiding is not how to detect AI use. It’s what kind of learners they actually want to produce, and whether they’re willing to ask students that question directly.\n\nIn Part 2, I’ll show what the second kind of use actually looks like: a Claude skill I built for my own MSc studies that changed how I prepare for exams and work through hard modelling problems. Not AI doing the work. AI making the struggle more productive.\n\nGodwill | MSc Health Data Science, University of Galway | statsbeneath.com"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Godwill.",
+    "section": "",
+    "text": "I’m doing a PhD in Statistics at Trinity College Dublin. My research asks whether AI helps or hurts how much students actually learn.\nThis blog is where I write about it, and about the statistics behind AI.\n\nGet new posts by email More about me"
+  },
+  {
+    "objectID": "index.html#latest",
+    "href": "index.html#latest",
+    "title": "Hi, I’m Godwill.",
+    "section": "Latest",
+    "text": "Latest\n\n\n\n\n\nThe Missing Seat at the Drawing Board: Putting Students at the Centre of University AI Policy\n\n\n\nUniversities are writing AI policies fast, and students are rarely in the room. What my years in youth health advocacy in Zimbabwe taught me about giving them a seat.\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use, it’s understanding why it works.\n\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "G\n\n\n\n\nPhD Researcher in Statistics, Trinity College Dublin · Bayesian Evaluation · Generative AI in Higher Education\nDid it work, for whom, and how sure can we be? As a PhD researcher in Statistics at Trinity College Dublin, I ask those questions about generative AI in higher education.\nI started in monitoring and evaluation in Zimbabwe, with a first-class degree in Operations Research and Statistics, designing M&E systems and baseline studies for community health, water, sanitation and hygiene (WASH), and young people’s sexual and reproductive health programmes. That work taught me that an evaluation is only as good as its data and its design: how outcomes are measured, who gets counted, and what a comparison can and cannot tell you.\nMy MSc in Health Data Science at the University of Galway specialised in Bayesian hierarchical modelling, with a thesis on spatio-temporal small area estimation of under-five malaria prevalence in West Africa. During a co-op with Eli Lilly’s Competitive Intelligence Statistics team, I curated and quality-checked clinical trial efficacy data.\nMy PhD uses Bayesian methods to evaluate how students’ use of generative AI affects their learning and assessment. It moves from a scoping review, to observational studies linking self-reported AI use with learning-platform and assessment data, and, where feasible, to randomised experiments. The problems are the ones I met in the field: exposure that is hard to measure, confounding, and outcomes observed over short windows."
+  },
+  {
+    "objectID": "about.html#what-youll-find-here",
+    "href": "about.html#what-youll-find-here",
+    "title": "About",
+    "section": "What you’ll find here",
+    "text": "What you’ll find here\nTwo kinds of posts. Under AI and Education, writing on AI and learning, for anyone. Under Machine Learning, the statistics behind machine learning, maths included."
+  },
+  {
+    "objectID": "about.html#what-im-working-on",
+    "href": "about.html#what-im-working-on",
+    "title": "About",
+    "section": "What I’m working on",
+    "text": "What I’m working on\nPhD, Trinity College Dublin: Bayesian evaluation of how students’ use of generative AI affects their learning and assessment.\nBayesian Explorer: An interactive Shiny app I built to help students develop intuition for Bayesian inference. Visualises prior-likelihood-posterior relationships in real time. Try it here →"
+  },
+  {
+    "objectID": "about.html#background",
+    "href": "about.html#background",
+    "title": "About",
+    "section": "Background",
+    "text": "Background\n\nPhD in Statistics, Trinity College Dublin (2026 to present)\nMSc Health Data Science, First Class, University of Galway\nBSc (Hons) Operations Research and Statistics, First Class, NUST, Zimbabwe\nCo-op, Competitive Intelligence Statistics, Eli Lilly and Company, Cork\nMonitoring, Evaluation and Research Specialist, Katswe Sistahood, Zimbabwe\nMonitoring and Evaluation Officer, Bekezela Home Based Care, Zimbabwe\nIreland Fellows Programme Scholar (Irish Aid), 2025\nNIH Gender & Health Summer Scholar, Johns Hopkins Bloomberg School of Public Health, 2024\nYALI Regional Fellow, 2024"
+  },
+  {
+    "objectID": "about.html#tools",
+    "href": "about.html#tools",
+    "title": "About",
+    "section": "Tools",
+    "text": "Tools\nR, Stan and JAGS for Bayesian modelling; Shiny and Quarto for interactive tools and writing; Python for machine learning workflows.\nMy approach: principles first, tools second. The foundations don’t just make you better at statistics. They make you harder to fool."
+  },
+  {
+    "objectID": "about.html#connect",
+    "href": "about.html#connect",
+    "title": "About",
+    "section": "Connect",
+    "text": "Connect\nI write about AI in higher education at statsbeneath.com, and I’m open to conversations with researchers, policymakers and teams working on evaluation.\n\n\nGitHub, code, projects, and open-source contributions\nLinkedIn, professional background and updates\nEmail, reach out directly\n\n\n\nThis site is built with Quarto and deployed on GitHub Pages. The source code is available on GitHub."
+  },
+  {
+    "objectID": "archive.html",
+    "href": "archive.html",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "Machine Learning\nThe statistics behind machine learning, maths included.\n\n\n\n\n\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use, it’s understanding why it works.\n\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "AI and Education",
+    "section": "",
+    "text": "AI and Education\nDoes AI help or hurt how much students actually learn? And how would we know?\n\n\n\n\n\n\n\n\n\n\nThe Missing Seat at the Drawing Board: Putting Students at the Centre of University AI Policy\n\n\n\nUniversities are writing AI policies fast, and students are rarely in the room. What my years in youth health advocacy in Zimbabwe taught me about giving them a seat.\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "notes/evaluating-ai-in-education/index.html",
     "href": "notes/evaluating-ai-in-education/index.html",
     "title": "Is It That Simple? Evaluating the Impact of AI in Education",
@@ -243,111 +376,6 @@
     "title": "Is It That Simple? Evaluating the Impact of AI in Education",
     "section": "References",
     "text": "References\n\nAnthropic. (2025). Anthropic Education Report: How university students use Claude. Link\nBastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122. Link\nBenedek, M., & Sziklai, B. R. (2025). Impact of AI tools on learning outcomes: Decreasing knowledge and over-reliance. arXiv:2510.16019. Link\nChirikov, I. (2026). Artificial Intelligence and Grade Inflation. CSHE Working Paper 26-3, UC Berkeley. Link\nCosgrave, J., Buchanan-Smith, M., & Warner, A. (2016). Evaluation of Humanitarian Action Guide. ALNAP/ODI. Link\nDumlao, J. M. Z., Wang, M., Xie, Z., Hu, J., Bar, I., Chaney, G., Gold, H., & Teplitskiy, M. (2026). Generative AI availability, grades, and student satisfaction at a large university. arXiv:2607.21534. Link\nKale, A., Ling, Y., & Imas, A. (2026). Underreporting of AI use: The role of social desirability bias. CHI 2026. Summary\nKestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning. Scientific Reports. Link\nLepp, M. (2026). Patterns of learner-AI interaction and academic performance in an object-oriented programming course. arXiv:2607.24755. Link\nNguyen, H. V., & Duong, M. T. T. (2026). Discrepancies between self-reported and peer-attributed frequencies of AI-assisted academic cheating among undergraduate students. Trends in Higher Education, 5(3), 83. Link"
-  },
-  {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "AI and Education",
-    "section": "",
-    "text": "AI and Education\nDoes AI help or hurt how much students actually learn? And how would we know?\n\n\n\n\n\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "archive.html",
-    "href": "archive.html",
-    "title": "Machine Learning",
-    "section": "",
-    "text": "Machine Learning\nThe statistics behind machine learning, maths included.\n\n\n\n\n\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use, it’s understanding why it works.\n\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "G\n\n\n\n\nPhD Researcher in Statistics, Trinity College Dublin · Bayesian Evaluation · Generative AI in Higher Education\nDid it work, for whom, and how sure can we be? As a PhD researcher in Statistics at Trinity College Dublin, I ask those questions about generative AI in higher education.\nI started in monitoring and evaluation in Zimbabwe, with a first-class degree in Operations Research and Statistics, designing M&E systems and baseline studies for community health, water, sanitation and hygiene (WASH), and young people’s sexual and reproductive health programmes. That work taught me that an evaluation is only as good as its data and its design: how outcomes are measured, who gets counted, and what a comparison can and cannot tell you.\nMy MSc in Health Data Science at the University of Galway specialised in Bayesian hierarchical modelling, with a thesis on spatio-temporal small area estimation of under-five malaria prevalence in West Africa. During a co-op with Eli Lilly’s Competitive Intelligence Statistics team, I curated and quality-checked clinical trial efficacy data.\nMy PhD uses Bayesian methods to evaluate how students’ use of generative AI affects their learning and assessment. It moves from a scoping review, to observational studies linking self-reported AI use with learning-platform and assessment data, and, where feasible, to randomised experiments. The problems are the ones I met in the field: exposure that is hard to measure, confounding, and outcomes observed over short windows."
-  },
-  {
-    "objectID": "about.html#what-youll-find-here",
-    "href": "about.html#what-youll-find-here",
-    "title": "About",
-    "section": "What you’ll find here",
-    "text": "What you’ll find here\nTwo kinds of posts. Under AI and Education, writing on AI and learning, for anyone. Under Machine Learning, the statistics behind machine learning, maths included."
-  },
-  {
-    "objectID": "about.html#what-im-working-on",
-    "href": "about.html#what-im-working-on",
-    "title": "About",
-    "section": "What I’m working on",
-    "text": "What I’m working on\nPhD, Trinity College Dublin: Bayesian evaluation of how students’ use of generative AI affects their learning and assessment.\nBayesian Explorer: An interactive Shiny app I built to help students develop intuition for Bayesian inference. Visualises prior-likelihood-posterior relationships in real time. Try it here →"
-  },
-  {
-    "objectID": "about.html#background",
-    "href": "about.html#background",
-    "title": "About",
-    "section": "Background",
-    "text": "Background\n\nPhD in Statistics, Trinity College Dublin (2026 to present)\nMSc Health Data Science, First Class, University of Galway\nBSc (Hons) Operations Research and Statistics, First Class, NUST, Zimbabwe\nCo-op, Competitive Intelligence Statistics, Eli Lilly and Company, Cork\nMonitoring, Evaluation and Research Specialist, Katswe Sistahood, Zimbabwe\nMonitoring and Evaluation Officer, Bekezela Home Based Care, Zimbabwe\nIreland Fellows Programme Scholar (Irish Aid), 2025\nNIH Gender & Health Summer Scholar, Johns Hopkins Bloomberg School of Public Health, 2024\nYALI Regional Fellow, 2024"
-  },
-  {
-    "objectID": "about.html#tools",
-    "href": "about.html#tools",
-    "title": "About",
-    "section": "Tools",
-    "text": "Tools\nR, Stan and JAGS for Bayesian modelling; Shiny and Quarto for interactive tools and writing; Python for machine learning workflows.\nMy approach: principles first, tools second. The foundations don’t just make you better at statistics. They make you harder to fool."
-  },
-  {
-    "objectID": "about.html#connect",
-    "href": "about.html#connect",
-    "title": "About",
-    "section": "Connect",
-    "text": "Connect\nI write about AI in higher education at statsbeneath.com, and I’m open to conversations with researchers, policymakers and teams working on evaluation.\n\n\nGitHub, code, projects, and open-source contributions\nLinkedIn, professional background and updates\nEmail, reach out directly\n\n\n\nThis site is built with Quarto and deployed on GitHub Pages. The source code is available on GitHub."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi, I’m Godwill.",
-    "section": "",
-    "text": "I’m doing a PhD in Statistics at Trinity College Dublin. My research asks whether AI helps or hurts how much students actually learn.\nThis blog is where I write about it, and about the statistics behind AI.\n\nGet new posts by email More about me"
-  },
-  {
-    "objectID": "index.html#latest",
-    "href": "index.html#latest",
-    "title": "Hi, I’m Godwill.",
-    "section": "Latest",
-    "text": "Latest\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use, it’s understanding why it works.\n\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "notes/ai-higher-education-part1/index.html",
-    "href": "notes/ai-higher-education-part1/index.html",
-    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
-    "section": "",
-    "text": "A student’s perspective on AI, academic integrity, and what learning actually needs to look like now."
-  },
-  {
-    "objectID": "notes/ai-higher-education-part1/index.html#the-contradiction-nobody-wants-to-name",
-    "href": "notes/ai-higher-education-part1/index.html#the-contradiction-nobody-wants-to-name",
-    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
-    "section": "The Contradiction Nobody Wants to Name",
-    "text": "The Contradiction Nobody Wants to Name\nYou cannot open a laptop in 2026 without touching AI.\nAdobe Reader prompts you to summarise the document before you’ve read a word. Google serves you an AI answer before the first blue link. Gmail wants to respond to your emails for you. LinkedIn wants to rewrite your posts. Grammarly is rewriting your sentences as you type them. GitHub Copilot is completing your code before you’ve finished thinking it through.\nGoogle Gemini is embedded in Docs, Slides, and Gmail. Microsoft Copilot lives inside Word, PowerPoint, and Excel: summarising, generating, suggesting, at every turn. These are the tools your university pays for, licenses, and recommends.\nThese aren’t tools students are sneaking in through the back door. These are the defaults. The licensed, institutionally approved, school-recommended defaults.\nAnd yet, we sign declarations stating we haven’t used AI.\nI want to be careful here, because this isn’t an argument for academic dishonesty. It’s an argument for institutional honesty. The dishonesty in higher education right now isn’t students using AI. It’s the pretence, increasingly impossible to maintain, that opting out is even an option."
-  },
-  {
-    "objectID": "notes/ai-higher-education-part1/index.html#the-maths-teacher-was-right.-but-the-problem-is-subtler-than-you-think",
-    "href": "notes/ai-higher-education-part1/index.html#the-maths-teacher-was-right.-but-the-problem-is-subtler-than-you-think",
-    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
-    "section": "The Maths Teacher Was Right. But the Problem Is Subtler Than You Think",
-    "text": "The Maths Teacher Was Right. But the Problem Is Subtler Than You Think\nMy high school maths teacher used to say: you learn maths by doing it. A hundred problems. Struggle, failure, correction, pattern recognition, until the concept stops being something you look up and becomes something you know. That principle hasn’t changed.\nWhat’s changed is that AI makes it very easy to simulate having done the work without actually doing it. A student can produce a polished answer without ever building the mental scaffold that makes the answer theirs. The output looks identical. The learning is absent.\nThat’s the real danger. And it’s subtle enough that even well-intentioned students can fall into it without noticing. You’re not cheating in the old sense. You’re not copying someone else’s essay. You’re doing something arguably more insidious: producing output that looks like understanding while quietly bypassing the process that would have created it."
-  },
-  {
-    "objectID": "notes/ai-higher-education-part1/index.html#which-subjects-are-most-exposed",
-    "href": "notes/ai-higher-education-part1/index.html#which-subjects-are-most-exposed",
-    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
-    "section": "Which Subjects Are Most Exposed?",
-    "text": "Which Subjects Are Most Exposed?\nNot all disciplines are equally vulnerable, and this distinction matters enormously for how institutions should respond.\nThe subjects most at risk are the ones where the output is the product: essays, reports, literature reviews, code submissions, reflection journals, policy briefs. In these disciplines, a polished final document has historically been sufficient evidence of learning. AI breaks that assumption completely. There is now no reliable inference from a well-written essay to the mind that supposedly wrote it.\nLess exposed are the subjects where the process is observable: lab practicals, oral defences, field placements, mathematical derivations shown step by step under exam conditions. In these settings, AI cannot silently substitute for you: the work leaves traces of the person doing it.\nThis is exactly why a supervisor reviewing your models can tell whether you understand them. Every modelling decision encodes a reasoning process, and that process either holds up under questioning or it doesn’t.\nWhen I fit Bayesian spatial models for my thesis, I insist on being able to derive the posterior distribution by hand. I want to explain why a single child’s malaria test result is a Bernoulli trial, why aggregating across children within a cluster gives you a Binomial likelihood, and why a Poisson approximation fails here: the data doesn’t qualify as a rare event. That argument has to live in my head, not in a chatbot response. When my supervisor pushes back, I need to have it.\nA submitted PDF essay encodes none of that. You cannot tell, from the document alone, whether the person who wrote it could defend a single sentence.\nDo universities still build that kind of intuition? That’s the question I’m not sure anyone is asking loudly enough.\nThe implication is important: the subjects that have always assessed through final written outputs are the ones that need to rethink their assessment design most urgently. The lab sciences and oral traditions have, perhaps accidentally, built in a degree of robustness. The humanities and social sciences, which have long relied on the essay as the primary vehicle of assessment, face the sharpest disruption."
-  },
-  {
-    "objectID": "notes/ai-higher-education-part1/index.html#so-what-might-actually-work-and-who-gets-to-decide",
-    "href": "notes/ai-higher-education-part1/index.html#so-what-might-actually-work-and-who-gets-to-decide",
-    "title": "You Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?",
-    "section": "So What Might Actually Work, and Who Gets to Decide?",
-    "text": "So What Might Actually Work, and Who Gets to Decide?\nI want to be careful here, because I don’t think I have the answer. What I have is a reflection, and a strong feeling that the answer cannot come from one side of the table alone.\nSome things feel worth exploring. Mini vivas, short oral defences where you’re asked to explain your own work, could tell a lecturer more in ten minutes than a submitted document ever could. Though I’ll be honest: if we’re not careful, students will just cram their own essays the night before, and we’ll have shifted the performance without shifting the learning.\nProcess-documented submissions. Staged drafts. Live problem-solving with unseen material. These aren’t new ideas. What’s new is the urgency.\nBut here’s what I keep coming back to, from a different part of my life entirely. I spent years working in HIV and SRHR advocacy and programme design, having been that same affected young person to being one of the people designing, implementing and evaluating such programs. The consistent failure in that space, not from bad intentions but from bad process, was designing for young people without designing with them. Programmes built on assumptions. Policies shaped by what adults thought young people needed, or feared, or would do. They often missed. Not because the people designing them were wrong to care, but because the people most affected weren’t genuinely at the drawing board.\nI see the same dynamic in higher education’s response to AI. The conversation is happening: in faculty meetings, in policy committees, in academic integrity offices. Students are largely not in that room. And yet students are the ones living inside this contradiction every day, navigating which tools are permitted, which are invisible, which are unavoidable, and what any of it actually means for whether they’re learning.\nWhat I’d actually advocate for is simple, and it’s not a policy recommendation: honest, structured conversations between institutions and students about what AI is actually doing to learning, not just to integrity. Not enforcement consultations. Not feedback forms. Real co-design, where students’ reflections about their own formation are treated as evidence, not noise.\nBecause right now the institutional response is built mostly on assumption and the instinct to protect academic integrity as a procedural value. I understand that instinct. I just don’t think it’s working. And I don’t think it will work until the people most affected are genuinely part of figuring out what comes next.\nThere is a distinction, and I think it’s the most important one in this conversation, between using AI as an agent to produce assignments, and using AI as a scaffold to genuinely understand better. One hollows out your formation. The other accelerates it. But students can only make that distinction meaningfully if someone has actually talked them through it, honestly, not in a two-hour compliance module.\nAI is here to stay. Learning will never look the same. The question institutions need to stop avoiding is not how to detect AI use. It’s what kind of learners they actually want to produce, and whether they’re willing to ask students that question directly.\n\nIn Part 2, I’ll show what the second kind of use actually looks like: a Claude skill I built for my own MSc studies that changed how I prepare for exams and work through hard modelling problems. Not AI doing the work. AI making the struggle more productive.\n\nGodwill | MSc Health Data Science, University of Galway | statsbeneath.com"
   },
   {
     "objectID": "posts/01-why-stats-matter/index.html",

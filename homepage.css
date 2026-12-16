@@ -347,6 +347,86 @@
   text-decoration: underline;
 }
 
+/* --- Simple page headers and writing list --- */
+/* The default title block is hidden site-wide above, so pages carry their own header */
+.page-header,
+.writing-section {
+  max-width: var(--max-content);
+  margin: 0 auto 2.5rem auto;
+  padding: 0;
+}
+
+.page-header {
+  margin-top: 2.5rem;
+}
+
+.page-header h1 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.page-header p {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 0.8rem;
+}
+
+.intro-links p {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.intro-link {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--green-accent) !important;
+  text-decoration: none;
+}
+
+.intro-link:hover {
+  text-decoration: underline;
+}
+
+.writing-section h2 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.small-print p {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.small-print a {
+  color: var(--green-accent);
+}
+
+/* Keep the date column narrow so titles sit close to their dates */
+div.quarto-post .metadata {
+  flex-basis: 7.5rem;
+  flex-shrink: 0;
+}
+
+/* Listing descriptions sit inside a link that inherited a near-black colour */
+.quarto-listing .listing-description a,
+.quarto-listing .listing-description p {
+  color: var(--text-secondary) !important;
+  text-decoration: none;
+}
+
 /* --- Responsive --- */
 @media (max-width: 640px) {
   .hero-section {

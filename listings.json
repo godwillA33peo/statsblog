@@ -18,6 +18,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/notes/evaluating-ai-in-education/index.html",
+      "/notes/ai-higher-education-part1/index.html",
       "/posts/04-likelihood-mle/index.html",
       "/posts/03-expected-value-loss-functions/index.html",
       "/posts/02-random-variables-distributions/index.html",

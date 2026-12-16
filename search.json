@@ -247,16 +247,16 @@
   {
     "objectID": "notes.html",
     "href": "notes.html",
-    "title": "Notes",
+    "title": "AI and Education",
     "section": "",
-    "text": "Observations on AI, learning, academia, and whatever else I notice at the intersection of technology and everyday life. Not always stats. Not always serious. Always honest.\n\n\n\n\n\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\ncausal-inference\n\nexperimental-design\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nAI\n\nEducation\n\nOpinion\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\nNo matching items"
+    "text": "AI and Education\nDoes AI help or hurt how much students actually learn? And how would we know?\n\n\n\n\n\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "archive.html",
     "href": "archive.html",
-    "title": "All Articles",
+    "title": "Machine Learning",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nCategories\n\n\n\nReading Time\n\n\n\n\n\n\n\n\nMarch 6, 2026\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\nFoundations, Probability\n\n\n11 min\n\n\n\n\n\n\nFebruary 16, 2026\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\nfoundations, probability\n\n\n12 min\n\n\n\n\n\n\nFebruary 13, 2026\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\nfoundations, probability\n\n\n10 min\n\n\n\n\n\n\nFebruary 10, 2026\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\nfoundations, machine-learning\n\n\n3 min\n\n\n\n\n\n\nNo matching items"
+    "text": "Machine Learning\nThe statistics behind machine learning, maths included.\n\n\n\n\n\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use, it’s understanding why it works.\n\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -270,7 +270,7 @@
     "href": "about.html#what-youll-find-here",
     "title": "About",
     "section": "What you’ll find here",
-    "text": "What you’ll find here\n\nArticles: the statistical foundations beneath machine learning, from random variables to likelihood. Intuition first, then the mathematics, then something you can actually use.\nNotes: shorter, more personal writing on AI, learning, and higher education."
+    "text": "What you’ll find here\nTwo kinds of posts. Under AI and Education, writing on AI and learning, for anyone. Under Machine Learning, the statistics behind machine learning, maths included."
   },
   {
     "objectID": "about.html#what-im-working-on",
@@ -303,16 +303,16 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "The statistical why behind every ML algorithm",
+    "title": "Hi, I’m Godwill.",
     "section": "",
-    "text": "For ML engineers and data scientists who want to understand the mathematics driving their models, not just tune the hyperparameters. Intuition first, code second.\nNew article every week.\n\nBrowse Articles Subscribe"
+    "text": "I’m doing a PhD in Statistics at Trinity College Dublin. My research asks whether AI helps or hurts how much students actually learn.\nThis blog is where I write about it, and about the statistics behind AI.\n\nGet new posts by email More about me"
   },
   {
-    "objectID": "index.html#latest-articles",
-    "href": "index.html#latest-articles",
-    "title": "The statistical why behind every ML algorithm",
-    "section": "Latest Articles",
-    "text": "Latest Articles\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nFoundations\n\nProbability\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nfoundations\n\nprobability\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nfoundations\n\nprobability\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nfoundations\n\nmachine-learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use,it’s understanding why it works.\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
+    "objectID": "index.html#latest",
+    "href": "index.html#latest",
+    "title": "Hi, I’m Godwill.",
+    "section": "Latest",
+    "text": "Latest\n\n\n\n\n\nIs It That Simple? Evaluating the Impact of AI in Education\n\n\n\nGive half the class AI, ban it for the other half, and compare marks. It sounds like the cleanest way to find out what AI does to learning, but is it that simple?\n\n\n\n\n\n\nOct 13, 2026\n\n\n\n\n\n\n\nYou Cannot Open a Laptop in 2026 Without Touching AI. So Why Are We Still Pretending?\n\n\n\nA student’s perspective on AI tools, academic integrity, and what honest learning looks like now that the room has changed.\n\n\n\n\n\n\nMar 12, 2026\n\n\n\n\n\n\n\nLikelihood: The Most Important Concept in ML That Nobody Teaches You\n\n\n\nEvery time you call model.fit(), you’re doing maximum likelihood estimation. MSE, cross-entropy, and Poisson deviance are all negative log-likelihoods in disguise. Understanding that single fact unifies everything you know about training models.\n\n\n\n\n\n\nMar 6, 2026\n\n\n\n\n\n\n\nExpected Value, Variance, and Why Your Loss Function Is a Statistic\n\n\n\nYou minimise loss functions every day. MSE, cross-entropy, MAE, they’re the core of model training. But each one is an expected value in disguise. Understanding that connection changes how you think about every model you build.\n\n\n\n\n\n\nFeb 16, 2026\n\n\n\n\n\n\n\nRandom Variables and Distributions: What Your Data Actually Is\n\n\n\nYour dataset isn’t just numbers in a CSV. It’s a realisation of random variables drawn from an unknown distribution. Until you understand that, every model you build is a guess about a process you haven’t described.\n\n\n\n\n\n\nFeb 13, 2026\n\n\n\n\n\n\n\nWhy Statistics Matters Before You Touch Machine Learning\n\n\n\nEveryone wants to build AI. But the real superpower isn’t knowing which algorithm to use, it’s understanding why it works.\n\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "notes/ai-higher-education-part1/index.html",
